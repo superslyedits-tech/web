@@ -1,0 +1,11 @@
+{
+  "name": "chrysalis-vault-wide-rupture-well",
+  "version": "0.3.4",
+  "description": "Chrysalis Vault 0.3c \u2014 hi-res rim detail patch for aperture/rupture inspection.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/smoke-test.js",
+    "serve": "node tools/serve.js"
+  },
+  "license": "UNLICENSED"
+}

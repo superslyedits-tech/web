@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chrysalis Vault 0.3d — Lab Performance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="view" aria-label="Chrysalis Vault visualizer"></canvas>
+
+  <section id="panel" class="panel">
+    <header>
+      <div>
+        <h1>Chrysalis Vault</h1>
+        <p>0.3d · Lab Performance</p>
+      </div>
+      <button id="hideUi" title="H">Hide</button>
+    </header>
+
+    <div class="controls">
+      <button id="toggle">Pause</button>
+      <button id="save">Save</button>
+      <button id="loadBtn">Load</button>
+      <input id="load" type="file" accept="application/json" hidden />
+      <button id="reset">Restart</button>
+      <button id="fullscreen">Fullscreen</button>
+      <button id="voidWatch">Void Verify</button>
+      <button id="screenshot">Frame PNG</button>
+      <button id="exportVoid">Export Packets</button>
+      <button id="microTrail">Void Trail</button>
+      <button id="smoothDraw">Smooth Field: Off</button>
+      <button id="applyHiRes">Apply Hi-Res</button>
+      <button id="gpuRender">GPU Render: Auto</button>
+      <button id="perfMode">Perf: Balanced</button>
+    </div>
+
+    <label class="range-row">
+      <span>Ref / Res Quality <b id="qualityLabel">100%</b></span>
+      <input id="quality" type="range" min="0.15" max="48" step="0.01" value="1" />
+    </label>
+
+    <label class="range-row">
+      <span>Time <b id="timeLabel">1.00×</b></span>
+      <input id="time" type="range" min="0" max="12" step="0.01" value="1" />
+    </label>
+
+    <div class="readout">
+      <div id="hudPhase">UNFOLD</div>
+      <div id="hudScore">score —</div>
+      <div id="hudVault">vault —</div>
+      <div id="hudDebt">debt —</div>
+      <div id="hudGraph">graph —</div>
+      <div id="hudCavity">cavity —</div>
+      <div id="hudVoid">void watch —</div>
+      <div id="hudFrames">version —</div>
+    </div>
+
+    <details>
+      <summary>Passive vault pulse</summary>
+      <pre id="vaultJson">{}</pre>
+    </details>
+
+    <details>
+      <summary>Void verification packet</summary>
+      <pre id="voidJson">{}</pre>
+    </details>
+
+    <p class="hint">Keys: Space pause · H hide UI · F fullscreen · O/P zoom/depth · drag pan/rotate · C cinematic pan · Z or 3 enter Cavity Well · Y wide rupture · [ / I adjust mouth width · J punch deeper · Q flip turnaround · D dive last void · B aperture viewport · R/Esc guaranteed exit · T topography · G graph · V isolated cavity · L lock source · [ / I cavity depth · X cavity mode · W void verification/overlay isolation · Y freeze toggle · U trail when unarmed · E export packets · K frame PNG · Ctrl+S save</p>
+    <p id="status" class="status"></p>
+  </section>
+
+  <script type="module" src="src/chrysalis-app.js"></script>
+</body>
+</html>
